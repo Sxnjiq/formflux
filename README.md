@@ -31,6 +31,9 @@ The commands are the same on every system. On Windows, type them in PowerShell.
     uv run render.py cherry          # OBJECT_001, 20 s
     uv run render.py astronaut       # OBJECT_005, 20 s
     uv run render.py bouquet         # OBJECT_006, 15 s
+    uv run render.py ironman         # Mark III helmet assembly, 15 s
+    uv run render.py camera          # vintage rangefinder camera, 15 s
+    uv run render.py reactor         # Mark I/II arc reactor, 15 s
     uv run render.py rose --still 9.5 12    # PNG frames for a quick look
 
 No window opens: the progress is printed, then the video is saved in the `out` folder.
